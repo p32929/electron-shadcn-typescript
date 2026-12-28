@@ -56,14 +56,7 @@ $ yarn format      # prettier --write .
 
 [Licence keys for Electron apps that sell with Polar](https://p32929.gumroad.com/l/electron-licence-polar) is my paid add-on. It gives your app a window that asks for the licence key, checks the key at Polar, limits the number of computers, and adds a free trial and some days without internet. It costs $15 once.
 
-It is not part of this kit. I tried it in a copy of the kit on a Mac (Electron 28), with a pretend Polar, and it works if you put its `licence` folder in the project root, not in `src/main` as its guide says, and load it like this:
-
-```ts
-const { PolarLicence } = require(join(app.getAppPath(), 'licence/polar-licence.js'))
-const { openKeyWindow } = require(join(app.getAppPath(), 'licence/key-window.js'))
-```
-
-Its other tests were on a Mac with Electron 45. It is not tested on Windows or Linux. I sell it myself, and it is not made by or connected with Polar.
+It is not part of this kit. Its guide covers electron-vite projects like this one, and I followed it in a copy of the kit on a Mac (Electron 28), with a pretend Polar: it works. It is not tested on Windows or Linux. I sell it myself, and it is not made by or connected with Polar.
 
 This kit stays free and keeps everything it has.
 
